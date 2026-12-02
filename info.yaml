@@ -1,7 +1,7 @@
 # Tiny Tapeout project information
 project:
   title: "ReCORDIC: Reconfigurable CORDIC + FIR/IIR DSP"
-  author: "Navya Singh"
+  author: "Navya Singh,Naren Karthik K, Modiyam Jahnavi, Eleena Mohapatra, RV College Of Engineering"
   discord: ""
   description: "A bit-serial CORDIC accelerator (vector rotation, magnitude and phase, selectable 5-12 iterations, optional shift-add gain compensation) sharing pins with a configurable signed 8-bit FIR/IIR filter (low-pass, IIR low-pass, high-pass, bypass). uio[0] selects the engine."
   language: "Verilog"
