@@ -101,3 +101,6 @@ The simulated coordinates are close to the expected values. The small difference
 No external hardware is required for RTL simulation. The design uses the Tiny Tapeout digital input, output and clock/reset interfaces.
 
 For physical testing, a compatible Tiny Tapeout carrier board and a means of driving the digital inputs and observing the outputs may be used. No PMOD, LED display, sensor or other external peripheral is required by the design itself.
+
+## Credits 
+We gratefully acknowledge the Center of Excellence (CoE) in Integrated Circuits and Systems (ICAS) and the Department of Electronics and Communication Engineering (ECE) for providing the necessary resources and guidance.Special thanks to Dr. H V Ravish Aradhya (HoD- ECE), Dr. K R Usha Rani (Associate Dean- PG), Dr. K. S. Geetha (Vice Principal) and Dr. K. N. Subramanya (Principal) for their constant encouragement and support in facilitating this Tiny Tapeout SKY26D submission.
